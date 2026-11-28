@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { MediaItem } from "../types/media";
 import { Play, BookOpen, Music, Newspaper, Star, Bookmark, Eye, Clock } from "lucide-react";
 
@@ -51,9 +52,11 @@ export default function MediaCard({ item, wireframeLabel, onSelectMedia }: Media
         className="wireframe-card aspect-video relative overflow-hidden cursor-pointer flex flex-col justify-between p-3"
       >
         {/* Background Image / Thumbnail */}
-        <img
+        <Image
           src={item.thumbnail}
           alt={item.title}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="absolute inset-0 w-full h-full object-cover opacity-75 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500 ease-out"
         />
 

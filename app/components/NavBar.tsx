@@ -2,7 +2,7 @@
 
 import React from "react";
 import { UserProfile } from "../types/media";
-import { Search, LogIn, UserPlus, LogOut, User } from "lucide-react";
+import { Search, LogIn, UserPlus, LogOut } from "lucide-react";
 
 interface NavBarProps {
   user: UserProfile;

@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { MediaItem } from "../types/media";
-import { X, Play, Pause, Volume2, Maximize2, BookOpen, Music, Newspaper, Star, Share2, ThumbsUp, Bookmark } from "lucide-react";
+import { X, Play, Pause, Volume2, BookOpen, Newspaper, Star, Share2, ThumbsUp } from "lucide-react";
 
 interface MediaPlayerModalProps {
   item: MediaItem | null;
@@ -58,9 +59,11 @@ export default function MediaPlayerModal({ item, onClose }: MediaPlayerModalProp
                   />
                 ) : (
                   <div className="relative w-full h-full">
-                    <img
+                    <Image
                       src={item.thumbnail}
                       alt={item.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 896px"
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
@@ -88,9 +91,11 @@ export default function MediaPlayerModal({ item, onClose }: MediaPlayerModalProp
                   }`}
                   style={{ animationDuration: "8s" }}
                 >
-                  <img
+                  <Image
                     src={item.thumbnail}
                     alt={item.title}
+                    width={80}
+                    height={80}
                     className="w-20 h-20 rounded-full object-cover border-2 border-indigo-500"
                   />
                 </div>

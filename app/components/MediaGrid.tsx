@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { MediaItem } from "../types/media";
 import MediaCard from "./MediaCard";
 import { LayoutGrid, List, Layers, SearchX } from "lucide-react";
@@ -85,9 +86,11 @@ export default function MediaGrid({ items, onSelectMedia, activeCategories }: Me
                 onClick={() => onSelectMedia(item)}
                 className="wireframe-card p-4 flex items-center gap-4 cursor-pointer hover:border-indigo-500/60 transition-all"
               >
-                <img
+                <Image
                   src={item.thumbnail}
                   alt={item.title}
+                  width={96}
+                  height={64}
                   className="w-24 h-16 object-cover rounded-lg shrink-0"
                 />
                 <div className="flex-1 min-w-0">
