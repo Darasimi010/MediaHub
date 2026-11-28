@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MediaHub",
-  description: "A site to access all media",
+  title: "MediaHub | Discover Videos, Books, Music & News",
+  description:
+    "A unified media discovery experience for videos, books, music, and news.",
 };
 
 export default function RootLayout({
