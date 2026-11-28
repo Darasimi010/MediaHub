@@ -160,11 +160,11 @@ export default function Home() {
         <footer className="mt-8 pt-6 border-t border-slate-800/80 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-2">
             <div className="w-5 h-5 border border-indigo-400 rotate-45 flex items-center justify-center text-[8px] text-indigo-300 font-bold">
-              <span className="-rotate-45">M</span>
+              <span className="-rotate-45">MH</span>
             </div>
             <span className="font-semibold text-slate-400">MediaHub Platform</span>
           </div>
-          <span>Built based on wireframe specification • Frontend Client Application</span>
+          <span>Built by <a href="https://github.com/Darasimi010" target="_blank" className="text-indigo-400 hover:text-indigo-300">Oluwadarasimi</a> • Frontend Client Application</span>
         </footer>
       </div>
 

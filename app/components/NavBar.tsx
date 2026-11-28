@@ -27,7 +27,7 @@ export default function NavBar({
           {/* Diamond Outline shape matching wireframe diamond logo */}
           <div className="w-11 h-11 border-2 border-indigo-400/80 rotate-45 flex items-center justify-center bg-indigo-950/40 rounded-sm shadow-[0_0_15px_rgba(99,102,241,0.3)] transition-all group-hover:border-indigo-300 group-hover:scale-105">
             <span className="-rotate-45 font-bold text-xs tracking-wider text-indigo-200">
-              logo
+              MH
             </span>
           </div>
         </div>
