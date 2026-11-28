@@ -1,0 +1,208 @@
+import { MediaItem } from "../types/media";
+
+export const MOCK_MEDIA_ITEMS: MediaItem[] = [
+  // VIDEOS
+  {
+    id: "video-1",
+    title: "Video 1: Cyberpunk City Cinematic Showcase",
+    category: "videos",
+    description: "An immersive 4K architectural tour through futuristic neon cityscape environments and atmospheric synthwave lighting.",
+    thumbnail: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    author: "Neon Motion Studios",
+    date: "2026-07-15",
+    durationOrPages: "12:45",
+    viewsOrReads: "342K views",
+    rating: 4.9,
+    tags: ["3D", "Sci-Fi", "Cinematic", "4K"],
+    featured: true,
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    id: "video-2",
+    title: "Video 2: Deep Space Nebula Exploration",
+    category: "videos",
+    description: "A cosmic voyage analyzing deep stellar phenomena, high-energy pulsars, and galaxy collisions.",
+    thumbnail: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    author: "Astrospheric",
+    date: "2026-07-10",
+    durationOrPages: "24:10",
+    viewsOrReads: "189K views",
+    rating: 4.8,
+    tags: ["Space", "Documentary", "Science"],
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+  },
+  {
+    id: "video-3",
+    title: "Video 3: Masterclass in Modern UI Animation",
+    category: "videos",
+    description: "Learn advanced micro-interactions, CSS keyframes, GPU acceleration, and interactive WebGL canvas effects.",
+    thumbnail: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80",
+    author: "DesignX Academy",
+    date: "2026-06-28",
+    durationOrPages: "18:05",
+    viewsOrReads: "95K views",
+    rating: 4.7,
+    tags: ["Design", "Frontend", "Animation"],
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+  },
+  {
+    id: "video-4",
+    title: "Video 4: Quantum Computing Frontiers",
+    category: "videos",
+    description: "Exploring fault-tolerant qubits, topological superconductors, and practical quantum algorithm execution.",
+    thumbnail: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80",
+    author: "Tech Horizons",
+    date: "2026-07-02",
+    durationOrPages: "15:30",
+    viewsOrReads: "210K views",
+    rating: 4.9,
+    tags: ["Quantum", "Tech", "Physics"],
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+  },
+  {
+    id: "video-5",
+    title: "Video 5: Atmospheric Drone Landscapes",
+    category: "videos",
+    description: "Breathtaking aerial footage captured over Scandinavian fjords, mist-covered mountains, and auroras.",
+    thumbnail: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    author: "Nordic Visuals",
+    date: "2026-06-14",
+    durationOrPages: "09:50",
+    viewsOrReads: "412K views",
+    rating: 5.0,
+    tags: ["Nature", "Drone", "4K"],
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+  },
+  {
+    id: "video-6",
+    title: "Video 6: AI Agent Architecture Deep Dive",
+    category: "videos",
+    description: "Breakdown of autonomous agent loops, tool calling frameworks, multi-turn reasoning, and memory trees.",
+    thumbnail: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+    author: "AI Research Lab",
+    date: "2026-07-18",
+    durationOrPages: "31:15",
+    viewsOrReads: "520K views",
+    rating: 4.9,
+    tags: ["AI", "Engineering", "Coding"],
+    contentUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoylikes.mp4"
+  },
+
+  // BOOKS
+  {
+    id: "book-1",
+    title: "Book 1: Designing Digital Systems",
+    category: "books",
+    description: "A comprehensive handbook for architecting resilient, scalable web applications and intuitive interfaces.",
+    thumbnail: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+    author: "Dr. Elena Vance",
+    date: "2026-03-12",
+    durationOrPages: "410 pages",
+    viewsOrReads: "42K reads",
+    rating: 4.8,
+    tags: ["Architecture", "Design", "E-Book"],
+    summaryText: "Chapter 1: Principles of Scalable Visual Hierarchies.\n\nGreat visual design begins with clear structural boundaries and purposeful typographic rhythm. When constructing dark interfaces, balance high contrast key accents against subdued neutral backgrounds..."
+  },
+  {
+    id: "book-2",
+    title: "Book 2: Chronicles of the Horizon",
+    category: "books",
+    description: "An epic sci-fi narrative detailing humanity's interstellar colony ships navigating uncharted star clusters.",
+    thumbnail: "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80",
+    author: "Marcus Vance",
+    date: "2026-05-01",
+    durationOrPages: "580 pages",
+    viewsOrReads: "88K reads",
+    rating: 4.9,
+    tags: ["Sci-Fi", "Fiction", "Bestseller"],
+    summaryText: "Prologue: The Silent Slipstream.\n\nThe sub-light engines hummed in a low rhythmic vibration against the obsidian hull of the SS Vanguard. Outside, light distorted into shimmering blue ribbons as space folded around the navigational drive..."
+  },
+  {
+    id: "book-3",
+    title: "Book 3: Mastering Reactive State",
+    category: "books",
+    description: "Detailed patterns for client-side state management, concurrency control, and real-time syncing.",
+    thumbnail: "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=80",
+    author: "Sarah Lin",
+    date: "2026-02-18",
+    durationOrPages: "290 pages",
+    viewsOrReads: "64K reads",
+    rating: 4.7,
+    tags: ["Programming", "React", "Tech"],
+    summaryText: "Chapter 1: The Foundations of Unidirectional Data Flow.\n\nManaging state effectively is the backbone of any robust web application. By keeping mutation strictly predictable and isolated, developers can prevent unexpected side-effects across complex UI components..."
+  },
+
+  // MUSIC
+  {
+    id: "music-1",
+    title: "Song 1: Midnight Cyber Synthwave",
+    category: "music",
+    description: "Atmospheric retrowave track with pulsing analog basslines and glittering vintage synthesizer arpeggios.",
+    thumbnail: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80",
+    author: "HyperDrive 84",
+    date: "2026-06-20",
+    durationOrPages: "03:45",
+    viewsOrReads: "1.2M plays",
+    rating: 4.9,
+    tags: ["Synthwave", "Electronic", "Ambient"],
+    contentUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  },
+  {
+    id: "music-2",
+    title: "Song 2: Lofi Chill Beats for Coding",
+    category: "music",
+    description: "Relaxing vinyl crackle combined with smooth jazz chords and warm bass for high-focus deep work sessions.",
+    thumbnail: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80",
+    author: "ChillHop District",
+    date: "2026-07-01",
+    durationOrPages: "04:12",
+    viewsOrReads: "2.4M plays",
+    rating: 5.0,
+    tags: ["Lofi", "Chill", "Focus"],
+    contentUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+  },
+  {
+    id: "music-3",
+    title: "Song 3: Celestial Orchestral Overture",
+    category: "music",
+    description: "Sweeping symphonic arrangement featuring brass fanfare, lush strings, and cinematic percussion.",
+    thumbnail: "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80",
+    author: "London Symphony Ensemble",
+    date: "2026-04-15",
+    durationOrPages: "05:30",
+    viewsOrReads: "650K plays",
+    rating: 4.9,
+    tags: ["Classical", "Cinematic", "Orchestral"],
+    contentUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+  },
+
+  // NEWS
+  {
+    id: "news-1",
+    title: "News 1: Next-Gen Web Engines Benchmark Released",
+    category: "news",
+    description: "Benchmark testing reveals a 3x speedup in JS execution and WebGPU rendering across modern desktop browsers.",
+    thumbnail: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    author: "Tech Desk Global",
+    date: "2026-07-22",
+    durationOrPages: "4 min read",
+    viewsOrReads: "45K views",
+    rating: 4.8,
+    tags: ["News", "Browser", "WebGPU"],
+    summaryText: "SAN FRANCISCO — In a landmark performance report released today, web standards researchers demonstrated unprecedented compilation speeds using new hybrid JIT compilers..."
+  },
+  {
+    id: "news-2",
+    title: "News 2: Breakneck Breakthroughs in Clean Fusion Energy",
+    category: "news",
+    description: "National laboratories report net energy gain sustained over 10 consecutive hours in tokamak plasma containment.",
+    thumbnail: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80",
+    author: "Scientific Digest",
+    date: "2026-07-21",
+    durationOrPages: "6 min read",
+    viewsOrReads: "112K views",
+    rating: 4.9,
+    tags: ["Energy", "Science", "Breakthrough"],
+    summaryText: "GENEVA — Nuclear fusion researchers at the International Tokamak Experiment have achieved a historical milestone: maintaining steady net-positive energy ignition..."
+  }
+];
