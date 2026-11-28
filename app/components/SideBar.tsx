@@ -2,7 +2,15 @@
 
 import React from "react";
 import { FilterState, MediaType } from "../types/media";
-import { Video, BookOpen, Music, Newspaper, Sparkles, Filter, RotateCcw } from "lucide-react";
+import {
+  Video,
+  BookOpen,
+  Music,
+  Newspaper,
+  Sparkles,
+  Filter,
+  RotateCcw,
+} from "lucide-react";
 
 interface SideBarProps {
   filters: FilterState;
@@ -21,12 +29,13 @@ export default function SideBar({
   onRatingChange,
   counts,
 }: SideBarProps) {
-  const categories: { id: MediaType; label: string; icon: React.ReactNode }[] = [
-    { id: "videos", label: "videos", icon: <Video className="w-4 h-4" /> },
-    { id: "books", label: "books", icon: <BookOpen className="w-4 h-4" /> },
-    { id: "music", label: "music", icon: <Music className="w-4 h-4" /> },
-    { id: "news", label: "news", icon: <Newspaper className="w-4 h-4" /> },
-  ];
+  const categories: { id: MediaType; label: string; icon: React.ReactNode }[] =
+    [
+      { id: "videos", label: "videos", icon: <Video className="w-4 h-4" /> },
+      { id: "books", label: "books", icon: <BookOpen className="w-4 h-4" /> },
+      { id: "music", label: "music", icon: <Music className="w-4 h-4" /> },
+      { id: "news", label: "news", icon: <Newspaper className="w-4 h-4" /> },
+    ];
 
   return (
     <aside className="wireframe-container p-5 flex flex-col justify-between w-full md:w-64 shrink-0 gap-6">
@@ -115,7 +124,9 @@ export default function SideBar({
               {[1, 2, 3, 4, 5].map((star) => (
                 <button
                   key={star}
-                  onClick={() => onRatingChange(star === filters.minRating ? 0 : star)}
+                  onClick={() =>
+                    onRatingChange(star === filters.minRating ? 0 : star)
+                  }
                   className={`w-7 h-7 rounded-lg text-xs font-semibold border transition-all ${
                     star <= filters.minRating
                       ? "bg-amber-500/20 border-amber-500/60 text-amber-300"
@@ -137,13 +148,13 @@ export default function SideBar({
           <span>Pro Membership</span>
         </div>
         <p className="text-xs text-slate-300">
-          Upgrade to get an ad-free experience & 4K media access.
+          Ad-free experience &amp; 4K media access is on the way.
         </p>
         <button
-          onClick={() => alert("Upgrade feature coming soon!")}
-          className="mt-1 py-1.5 px-3 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white rounded-lg text-xs font-bold transition-all shadow-md"
+          disabled
+          className="mt-1 py-1.5 px-3 bg-indigo-500/15 border border-indigo-400/25 text-indigo-300/80 rounded-lg text-xs font-semibold cursor-not-allowed"
         >
-          Upgrade Now
+          Coming Soon
         </button>
       </div>
     </aside>
